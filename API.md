@@ -1,4 +1,3 @@
-# API
 Please find below the docs for REST API endpoints.
 ## Generate Report
 
