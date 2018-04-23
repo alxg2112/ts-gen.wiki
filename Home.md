@@ -7,28 +7,28 @@ Welcome to the ts-gen wiki!
 Generates report using provided CSV.
 
 * ### URL
-`/generate-report?raw-csv=[:raw-csv]`
+     `/generate-report?raw-csv=[:raw-csv]`
 
 * ### Method
-`GET`
+     `GET`
 
 * ### URL Params
 
-**Required:**
+     **Required:**
 
-`raw-csv=[string]`
+     `raw-csv=[string]`
 
 * ### Success Response
 
-**Code:** `200`
+     **Code:** `200`
 
-**Content:** `[*.xlsx report file]`
+     **Content:** `[*.xlsx report file]`
 
 * ### Error Response
 
-**Code:** any `4xx` or `5xx`
+     **Code:** any `4xx` or `5xx`
 
-**Content:** `whatever`
+     **Content:** `whatever`
 
 * ### Sample Call
 
