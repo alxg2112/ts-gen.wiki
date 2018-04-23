@@ -1,7 +1,9 @@
 Please find below the docs for REST API endpoints.
 ## Generate Report
 
-Generates report using provided CSV.
+Generates report using provided CSV. 
+
+Please note, that server does **NOT** perform any validations against provided CSV, so let's make gentlemen's agreement: you are sending correct data. Thank you!
 
 * ### URL
      `/generate-report?raw-csv=[:raw-csv]`
