@@ -2,7 +2,7 @@ Welcome to the ts-gen wiki!
 
 # API
 
-## Generate Report (`GET`)
+## Generate Report
 
 Generates report using provided CSV.
 
